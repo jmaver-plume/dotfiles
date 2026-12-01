@@ -40,7 +40,7 @@ set showmode
 " showcmd: show partial command in the status line
 set showcmd
 " visualbell: use visual bell instead of audible
-set visualbell
+set visualbell set noerrorbells
 
 "" ========================================================
 "" Leader Settings
@@ -129,3 +129,5 @@ set NERDTree
 "   :source ~/.ideavimrc
 " List of actions: 
 "   https://gist.github.com/lexxish/6d629fa9b38581be3ece2a523879cfb7
+"
+

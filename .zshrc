@@ -115,3 +115,15 @@ alias now='date -u +%Y-%m-%dT%H:%M:%SZ'
 alias g='git'
 alias k='kubectl'
 alias ll='ls -lG'
+
+export PATH="$HOME/bin:$HOME/bin/zx:$PATH"
+
+# fnm
+FNM_PATH="/opt/homebrew/opt/fnm/bin"
+if [ -d "$FNM_PATH" ]; then
+  eval "$(fnm env --shell zsh)"
+fi
+
+awsps () {
+  aws ssm get-parameter --with-decryption --name ${1} --query Parameter.Value --output text
+}
