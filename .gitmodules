@@ -1,9 +1,6 @@
 [submodule "zsh-autosuggestions"]
 	path = zsh-autosuggestions
 	url = https://github.com/zsh-users/zsh-autosuggestions
-[submodule "kickstart.nvim"]
-	path = kickstart.nvim
-	url = git@github.com:jmaver-plume/kickstart.nvim.git
 [submodule "fzf-tab"]
 	path = fzf-tab
 	url = https://github.com/Aloxaf/fzf-tab

@@ -61,7 +61,7 @@ fi
 eval "$("$BREW_BIN" shellenv)"
 brew bundle install --no-upgrade --file="$DOTFILES_DIR/Brewfile"
 git -C "$DOTFILES_DIR" submodule update --init --recursive -- \
-    fzf-tab kickstart.nvim zsh-autosuggestions
+    fzf-tab zsh-autosuggestions
 
 create_symlink ".hushlogin" "$HOME/.hushlogin"
 create_symlink ".ideavimrc" "$HOME/.ideavimrc"
@@ -69,7 +69,7 @@ create_symlink ".zshrc" "$HOME/.zshrc"
 create_symlink "ghostty" "$HOME/.config/ghostty/config"
 create_symlink "zsh-autosuggestions" "$HOME/.zsh/zsh-autosuggestions"
 create_symlink "fzf-tab" "$HOME/.zsh/fzf-tab"
-create_symlink "kickstart.nvim" "$HOME/.config/nvim"
+create_symlink "nvim" "$HOME/.config/nvim"
 configure_git
 
 echo "Done!"
