@@ -116,7 +116,7 @@ alias g='git'
 alias k='kubectl'
 alias ll='ls -lG'
 
-export PATH="$HOME/bin:$HOME/bin/zx:$PATH"
+export PATH="$HOME/.local/bin:$HOME/bin:$HOME/bin/zx:$PATH"
 
 # fnm
 FNM_PATH="/opt/homebrew/opt/fnm/bin"
